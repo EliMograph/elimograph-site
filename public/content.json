@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "name": "elimograph",
+    "role": "",
+    "reel": "reel 2024–2026",
+    "available": true,
+    "availableText": "Available",
+    "bookText": "Book a project",
+    "workText": "Work"
+  },
+  "services": [
+    { "icon": "play", "title": "", "text": "" },
+    { "icon": "phone", "title": "", "text": "" },
+    { "icon": "type", "title": "", "text": "" },
+    { "icon": "logo", "title": "", "text": "" },
+    { "icon": "chart", "title": "", "text": "" },
+    { "icon": "spark", "title": "", "text": "" }
+  ],
+  "categories": [
+    { "slug": "ads", "title": "Ads", "frame": "plain" },
+    { "slug": "launch", "title": "Launch videos", "frame": "laptop" },
+    { "slug": "app-reels", "title": "App reels", "frame": "phone" },
+    { "slug": "kinetic", "title": "Kinetic typography", "frame": "plain" },
+    { "slug": "logo", "title": "Logo & brand", "frame": "plain" },
+    { "slug": "data", "title": "Data", "frame": "plain" }
+  ],
+  "experience": [
+    { "period": "2026 — Now", "role": "Senior Motion Designer", "company": "Studio Halbton — Berlin, DE", "text": "Creative direction · brand motion systems · mentoring juniors" },
+    { "period": "2024 — 2026", "role": "Motion Designer", "company": "Nordlicht Motion — Berlin, DE", "text": "Campaign visuals · 2D/3D · social-first creatives" },
+    { "period": "2022 — 2024", "role": "Junior Motion Designer", "company": "Pixlab Studio — Kyiv, UA", "text": "E-commerce creatives · product animation · client feedback loops" },
+    { "period": "2020 — 2022", "role": "Freelance Motion Designer & Editor", "company": "Remote — UA / EU", "text": "Explainers · logo animation · social content · first paid gigs" }
+  ],
+  "education": [
+    { "period": "2020 — 2024", "title": "BA, Multimedia Design", "place": "Kyiv College of Design — Kyiv, UA", "text": "Design fundamentals · digital media · motion · typography" },
+    { "period": "2022 — 2023", "title": "Motion Design Intensive", "place": "Projector Creative & Tech Institute — Kyiv, UA (online)", "text": "2D/3D · typography in motion · compositing" },
+    { "period": "2018 — Now", "title": "Self-Taught Motion Practice", "place": "Online", "text": "School of Motion · YouTube · daily renders · side quests" }
+  ],
+  "contacts": {
+    "email": "",
+    "x": "",
+    "instagram": "",
+    "linkedin": "",
+    "upwork": "",
+    "contra": "",
+    "fiverr": ""
+  }
+}

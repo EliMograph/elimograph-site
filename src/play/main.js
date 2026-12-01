@@ -1,7 +1,7 @@
 import './style.css';
 import * as THREE from 'three';
-import { createCube } from './cube.js';
-import { getPalette, applyPalette } from './palettes.js';
+import { createCube } from '../cube.js';
+import { getPalette, applyPalette } from '../palettes.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];

@@ -4,7 +4,7 @@ import puppeteer from 'puppeteer-core';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const url = (process.argv[2] || 'http://localhost:5173') + '/?works=/dev-fixtures/works.json';
+const url = (process.argv[2] || 'http://localhost:5173') + '/play/?works=/dev-fixtures/works.json';
 const out = path.resolve('dev-fixtures/shots');
 fs.mkdirSync(out, { recursive: true });
 const pf = process.env.PROGRAMFILES || 'C:\\Program Files', pf86 = process.env['PROGRAMFILES(X86)'] || 'C:\\Program Files (x86)';

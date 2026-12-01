@@ -1,0 +1,4 @@
+.soon { min-height: 100vh; min-height: 100svh; padding: calc(var(--bar-h) + 120px) var(--gut) 80px; display: grid; align-content: center; justify-items: start; gap: 24px; }
+.soon__p { font: 400 14px/1.5 'Mono', monospace; text-transform: uppercase; letter-spacing: 0.04em; color: var(--acc); }
+.soon .btn { margin-top: 24px; }
+.bar__r:hover { color: var(--fg); }
