@@ -58,11 +58,11 @@
     },
     {
       "source": "/work/:slug",
-      "destination": "/work/index.html"
+      "destination": "/work"
     },
     {
       "source": "/work",
-      "destination": "/work/index.html"
+      "destination": "/work"
     }
   ]
 }
